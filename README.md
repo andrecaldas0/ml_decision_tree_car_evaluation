@@ -72,4 +72,4 @@ jupyter notebook IAM_AVA04_AndreSilva_BrianPaixao_LeandroSantos.ipynb
 
 **André da Silva Caldas Chagas**  
 Bacharelado em Ciência e Tecnologia - UFBA  
-[GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fandrecaldas0) | [LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fandrecaldas0%2F)
+
