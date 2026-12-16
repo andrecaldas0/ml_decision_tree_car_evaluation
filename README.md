@@ -65,7 +65,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn ucimlrepo jupyter ipyke
 4. Abra o notebook no Jupyter ou VS Code:
 
 ```bash
-jupyter notebook IAM_AVA04_AndreSilva.ipynb
+jupyter notebook IAM_AVA04_AndreSilva_BrianPaixao_LeandroSantos.ipynb
 ```
 
 ## Autor
